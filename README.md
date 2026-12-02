@@ -1,25 +1,20 @@
 GitHub Explorer
+
 Aplicação web para buscar perfis do GitHub e ver os repositórios mais recentes de cada pessoa. Projeto final da disciplina de React, usando a API pública do GitHub.
 
 Funcionalidades
+
 Busca de perfil pelo nome de usuário, com mensagens de carregando, erro e "usuário não encontrado"
+
 Página do usuário (/usuario/:login) com foto, bio, números e lista de repositórios recentes
+
 Tema claro e escuro, salvo no navegador
+
 Layout responsivo (celular, tablet e desktop)
+
 Navegação sem recarregar a página
-Tecnologias
-React
-React Router
-Tailwind CSS
-Vite
-ESLint
-API pública do GitHub
-Como rodar localmente
-git clone LINK-DO-REPOSITORIO
-cd github-explorer
-npm install
-npm run dev
-Abra o endereço que aparecer no terminal (normalmente http://localhost:5173).
+
+Tecnologias, React, React Router, Tailwind CSS, Vite, ESLint, API pública do GitHub, Como rodar localmente, git clone LINK-DO-REPOSITORIO, d github-explorer, npm install, npm run dev, Abra o endereço que aparecer no terminal (normalmente http://localhost:5173).
 
 Outros comandos:
 
